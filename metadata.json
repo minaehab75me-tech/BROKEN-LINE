@@ -1,0 +1,8 @@
+{
+  "name": "Remix Defilade 3D RTS Prototype",
+  "description": "A browser-based 3D tactical RTS featuring desert combat, logistics loops, base capturing, and low-poly warfare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
